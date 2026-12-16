@@ -16,7 +16,7 @@
     "react-countup": "^6.5.3",
     "react-dom": "19.2.4",
     "react-intersection-observer": "^10.0.3",
-    "react-responsive-modal": "^7.1.0",
+    "react-responsive-modal": "^8.0.0",
     "swiper": "^12.1.4",
     "vanilla-tilt": "^1.8.1",
     "wowjs": "^1.1.3"
