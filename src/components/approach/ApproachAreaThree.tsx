@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -27,14 +28,14 @@ export default function ApproachAreaThree() {
                 <Link href="/project-details" className="btn_approach text-nowrap wow fadeInUp"
                   data-wow-delay="0.5s">
                   Discover & Understand
-                  <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                  <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                 </Link>
               </div>
               <div className="mt-lg-5 updowns">
                 <Link href="/project-details" className="btn_approach text-nowrap wow fadeInUp"
                   data-wow-delay="0.5s">
                   Optimize & Scale
-                  <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                  <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                 </Link>
               </div>
             </div>
@@ -43,21 +44,21 @@ export default function ApproachAreaThree() {
                 <Link href="/project-details" className="btn_approach text-nowrap wow fadeInUp"
                   data-wow-delay="0.5s">
                   Strategize & Plan
-                  <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                  <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                 </Link>
               </div>
               <div className="mt-lg-5 pt-xl-5 zoom-in">
                 <Link href="/project-details" className="btn_approach text-nowrap wow fadeInUp"
                   data-wow-delay="0.5s">
                   Create & Execute
-                  <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                  <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                 </Link>
               </div>
             </div>
           </div>
         </div>
-        <img src="assets/img/element/pattren-circle.png" alt="img" className="pattren-circle cir36" />
-        <img src="assets/img/element/pattren.png" alt="img" className="pattren zoom-in" />
+        <Image src={`/assets/img/element/pattren-circle.png`} width={352} height={352} alt="img" className="pattren-circle cir36" />
+        <Image src={`/assets/img/element/pattren.png`} width={168} height={168} alt="img" className="pattren zoom-in" />
       </section>
     </>
   )

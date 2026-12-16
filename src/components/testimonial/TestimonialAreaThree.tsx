@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { Autoplay, EffectFade, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -107,7 +108,7 @@ export default function TestimonialAreaThree() {
                   <SwiperSlide className="swiper-slide">
                     <div className="testimonial-slide-items03">
                       <div className="thumb w-100">
-                        <img src="assets/img/testimonial/testimonial-thumbv31.png" alt="img" />
+                        <Image src={`/assets/img/testimonial/testimonial-thumbv31.png`} width={512} height={632} alt="img" />
                       </div>
                       <div className="name-box p-xxl-4 p-3">
                         <div className="fs-24px text-uppercase text-dark mb-1">
@@ -118,9 +119,9 @@ export default function TestimonialAreaThree() {
                         </p>
                       </div>
                       <div className="pra-box fs-24px text-dark text-uppercase lh-base">
-                        "Working with this agency transformed our digital presence. Their strategy
+                        &ldquo;Working with this agency transformed our digital presence. Their strategy
                         creativity drove real results and measurable
-                        growth "
+                        growth &rdquo;
                       </div>
                       <div className="ratting-box p-xxl-4 p-3">
                         <div className="fs-24px text-uppercase text-dark mb-1">
@@ -135,7 +136,7 @@ export default function TestimonialAreaThree() {
                   <SwiperSlide className="swiper-slide">
                     <div className="testimonial-slide-items03">
                       <div className="thumb w-100">
-                        <img src="assets/img/testimonial/testimonial-thumbv31.png" alt="img" />
+                        <Image src={`/assets/img/testimonial/testimonial-thumbv31.png`} width={512} height={632} alt="img" />
                       </div>
                       <div className="name-box p-xxl-4 p-3">
                         <div className="fs-24px text-uppercase text-dark mb-1">
@@ -146,9 +147,9 @@ export default function TestimonialAreaThree() {
                         </p>
                       </div>
                       <div className="pra-box fs-24px text-dark text-uppercase lh-base">
-                        "Working with this agency transformed our digital presence. Their strategy
+                        &ldquo;Working with this agency transformed our digital presence. Their strategy
                         creativity drove real results and measurable
-                        growth "
+                        growth &rdquo;
                       </div>
                       <div className="ratting-box p-xxl-4 p-3">
                         <div className="fs-24px text-uppercase text-dark mb-1">

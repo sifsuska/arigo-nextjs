@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Count from "../common/Count";
 
 export default function CountDownAreaOne() {
@@ -21,10 +22,10 @@ export default function CountDownAreaOne() {
           </div>
           <div className="thumb-inner-one d-flex justify-content-between">
             <div className="thumb rounded-4 wow fadeInUp" data-wow-delay="0.6s">
-              <img src="assets/img/thumbnail/crafting-thumb1.png" alt="img" className="rounded-4" />
+              <Image src={`/assets/img/thumbnail/crafting-thumb1.png`} width={290} height={202} alt="img" className="rounded-4" />
             </div>
             <div className="thumb rounded-4 wow fadeInUp" data-wow-delay="0.7s">
-              <img src="assets/img/thumbnail/crafting-thumb2.png" alt="img" className="rounded-4" />
+              <Image src={`/assets/img/thumbnail/crafting-thumb2.png`} width={206} height={242} alt="img" className="rounded-4" />
             </div>
           </div>
           <div className="crafting-counter-wrap">
@@ -78,10 +79,10 @@ export default function CountDownAreaOne() {
           </div>
           <div className="thumb-inner-two d-flex justify-content-between">
             <div className="thumb rounded-4 wow fadeInUp" data-wow-delay="0.8s">
-              <img src="assets/img/thumbnail/crafting-thumb3.png" alt="img" className="rounded-4" />
+              <Image src={`/assets/img/thumbnail/crafting-thumb3.png`} width={206} height={242} alt="img" className="rounded-4" />
             </div>
             <div className="thumb rounded-4 wow fadeInUp" data-wow-delay="0.9s">
-              <img src="assets/img/thumbnail/crafting-thumb4.png" alt="img" className="rounded-4" />
+              <Image src={`/assets/img/thumbnail/crafting-thumb4.png`} width={290} height={202} alt="img" className="rounded-4" />
             </div>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function BlogAreaTwo() {
@@ -44,9 +45,9 @@ export default function BlogAreaTwo() {
                   <div className="news-thumb-area overflow-hidden rounded-3">
                     <Link href="/blog-details"
                       className="news-image image-box-effect position-relative overflow-hidden">
-                      <img src="assets/img/blog/blog2-v1.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog2-v1.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog2-v1.png" alt="img" className="w-100" />
+                      <Image src={`/assets/img/blog/blog2-v1.png`} width={348} height={404} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog2-v1.png`} width={348} height={404} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog2-v1.png`} width={348} height={404} alt="img" className="w-100" />
                     </Link>
                   </div>
                   <div
@@ -73,7 +74,7 @@ export default function BlogAreaTwo() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW Blog details
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>
@@ -85,9 +86,9 @@ export default function BlogAreaTwo() {
                   <div className="news-thumb-area overflow-hidden rounded-3">
                     <Link href="/blog-details"
                       className="news-image image-box-effect position-relative overflow-hidden">
-                      <img src="assets/img/blog/blog2-v2.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog2-v2.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog2-v2.png" alt="img" className="w-100" />
+                      <Image src={`/assets/img/blog/blog2-v2.png`} width={348} height={404} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog2-v2.png`} width={348} height={404} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog2-v2.png`} width={348} height={404} alt="img" className="w-100" />
                     </Link>
                   </div>
                   <div
@@ -114,7 +115,7 @@ export default function BlogAreaTwo() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW Blog details
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>

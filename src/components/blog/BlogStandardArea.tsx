@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -23,7 +24,7 @@ export default function BlogStandardArea() {
                         <span className="date">16</span>
                       </div>
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/blog-standard1.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/blog-standard1.png`} width={901} height={440} sizes="100vw" alt="img" className="w-100" />
                       </Link>
                       <div className="conts">
                         <div className="d-flex mb-2 align-items-center gap-md-4 gap-3">
@@ -74,13 +75,13 @@ export default function BlogStandardArea() {
                         
                             <SwiperSlide className="swiper-slide">
                               <Link href="/blog-details" className="thumb w-100 d-block">
-                                <img src="assets/img/blog/blog-standard2.png" alt="img"
+                                <Image src={`/assets/img/blog/blog-standard2.png`} width={901} height={440} sizes="100vw" alt="img"
                                   className="w-100" />
                               </Link>
                             </SwiperSlide>
                             <SwiperSlide className="swiper-slide">
                               <Link href="/blog-details" className="thumb w-100 d-block">
-                                <img src="assets/img/blog/blog-standard2.png" alt="img"
+                                <Image src={`/assets/img/blog/blog-standard2.png`} width={901} height={440} sizes="100vw" alt="img"
                                   className="w-100" />
                               </Link>
                             </SwiperSlide>
@@ -130,7 +131,7 @@ export default function BlogStandardArea() {
                       </div>
                         <VideoPopup>
                       <div className="thumb position-relative w-100 d-center">
-                        <img src="assets/img/blog/blog-standard3.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/blog-standard3.png`} width={901} height={440} sizes="100vw" alt="img" className="w-100" />
                         <a style={{cursor: "pointer"}}
                           className="video-blog video-popup position-absolute">
                           <i className="fas fa-play"></i>
@@ -173,7 +174,7 @@ export default function BlogStandardArea() {
                         <span className="date">16</span>
                       </div>
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/blog-standard4.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/blog-standard4.png`} width={901} height={440} sizes="100vw" alt="img" className="w-100" />
                       </Link>
                       <div className="conts">
                         <div className="d-flex mb-2 align-items-center gap-md-4 gap-3">
@@ -308,7 +309,7 @@ export default function BlogStandardArea() {
                   <div className="d-flex flex-column gap-4">
                     <div className="recent-right-item">
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/recent-blog1.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/recent-blog1.png`} width={80} height={80} alt="img" className="w-100" />
                       </Link>
                       <div className="cont">
                         <div className="d-flex mb-1 fs-seven text-theme fw-medium align-items-center gap-2">
@@ -323,7 +324,7 @@ export default function BlogStandardArea() {
                     <div className="border-bottom"></div>
                     <div className="recent-right-item">
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/recent-blog2.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/recent-blog2.png`} width={80} height={80} alt="img" className="w-100" />
                       </Link>
                       <div className="cont">
                         <div className="d-flex mb-1 fs-seven text-theme fw-medium align-items-center gap-2">
@@ -338,7 +339,7 @@ export default function BlogStandardArea() {
                     <div className="border-bottom"></div>
                     <div className="recent-right-item">
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/recent-blog3.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/recent-blog3.png`} width={80} height={80} alt="img" className="w-100" />
                       </Link>
                       <div className="cont">
                         <div className="d-flex mb-1 fs-seven text-theme fw-medium align-items-center gap-2">

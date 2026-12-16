@@ -1,5 +1,6 @@
 "use client";
 import menu_data from "@/data/menu-data";
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -34,7 +35,7 @@ export default function MobileMenu() {
                     {item.sub_menus.map((sub_item, index) => (
                       <div key={index} className="homemenu">
                         <Link href={sub_item.link} className="homemenu-thumb d-center px-2">
-                          <img src={sub_item.img} alt="img" />
+                          <Image src={`/${sub_item.img}`} width={410} height={410} alt="img" />
                           <span className="demo-button d-center py-2 px-3 p1-bg">
                             <span className="white">{sub_item.title}</span>
                           </span>

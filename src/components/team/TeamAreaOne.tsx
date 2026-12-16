@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -75,7 +76,7 @@ export default function TeamAreaOne() {
                 >
                   <SwiperSlide>
                     <div className="my-team_big">
-                      <img src="assets/img/team/team-u1.png" className="mimg" alt="img" />
+                      <Image src={`/assets/img/team/team-u1.png`} width={376} height={514} className="mimg" alt="img" />
                       <div className="social-white position-absolute bottom-0 start-0 gap-xl-3 gap-2 d-flex align-items-center m-xxl-4 m-xl-3 m-2">
                         <a href="#" className="icon"><i className="fa-brands fa-facebook"></i></a>
                         <a href="#" className="icon"><i className="fa-brands fa-dribbble"></i></a>
@@ -90,7 +91,7 @@ export default function TeamAreaOne() {
                   </SwiperSlide>
                   <SwiperSlide>
                     <div className="my-team_big">
-                      <img src="assets/img/team/team-u2.png" className="mimg" alt="img" />
+                      <Image src={`/assets/img/team/team-u2.png`} width={602} height={773} className="mimg" alt="img" />
                       <div className="social-white position-absolute bottom-0 start-0 gap-xl-3 gap-2 d-flex align-items-center m-xxl-4 m-xl-3 m-2">
                         <a href="#" className="icon"><i className="fa-brands fa-facebook"></i></a>
                         <a href="#" className="icon"><i className="fa-brands fa-dribbble"></i></a>
@@ -105,7 +106,7 @@ export default function TeamAreaOne() {
                   </SwiperSlide>
                   <SwiperSlide>
                     <div className="my-team_big">
-                      <img src="assets/img/team/team-u3.png" className="mimg" alt="img" />
+                      <Image src={`/assets/img/team/team-u3.png`} width={596} height={716} className="mimg" alt="img" />
                       <div className="social-white position-absolute bottom-0 start-0 gap-xl-3 gap-2 d-flex align-items-center m-xxl-4 m-xl-3 m-2">
                         <a href="#" className="icon"><i className="fa-brands fa-facebook"></i></a>
                         <a href="#" className="icon"><i className="fa-brands fa-dribbble"></i></a>
@@ -142,17 +143,17 @@ export default function TeamAreaOne() {
                 >
                   <SwiperSlide>
                     <div className="my_team-item">
-                      <img src="assets/img/team/team-u1.png" className="mimg" alt="img" />
+                      <Image src={`/assets/img/team/team-u1.png`} width={376} height={514} className="mimg" alt="img" />
                     </div>
                   </SwiperSlide>
                   <SwiperSlide>
                     <div className="my_team-item">
-                      <img src="assets/img/team/team-u2.png" className="mimg" alt="img" />
+                      <Image src={`/assets/img/team/team-u2.png`} width={602} height={773} className="mimg" alt="img" />
                     </div>
                   </SwiperSlide>
                   <SwiperSlide>
                     <div className="my_team-item">
-                      <img src="assets/img/team/team-u3.png" className="mimg" alt="img" />
+                      <Image src={`/assets/img/team/team-u3.png`} width={596} height={716} className="mimg" alt="img" />
                     </div>
                   </SwiperSlide>
                 </Swiper>

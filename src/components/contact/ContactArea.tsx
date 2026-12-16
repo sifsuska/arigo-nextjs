@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 
 export default function ContactArea() {
@@ -38,7 +39,7 @@ export default function ContactArea() {
                     <a href="javascript:void(0)"
                       className="common_btn gap-2 mt-2 w-100 py-3 rounded-pill d-center px-2 text-nowrap">
                       SEND MESSAGE
-                      <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                      <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                     </a>
                   </div>
                 </div>

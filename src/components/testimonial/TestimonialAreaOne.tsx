@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -12,22 +13,22 @@ export default function TestimonialAreaOne() {
           <div className="space-bottom">
             <div className="sponsor-wrap">
               <div className="sponsor_item">
-                <img src="assets/img/sponsor/sponsor1.png" alt="img" />
+                <Image src={`/assets/img/sponsor/sponsor1.png`} width={192} height={47} alt="img" />
               </div>
               <div className="sponsor_item">
-                <img src="assets/img/sponsor/sponsor2.png" alt="img" />
+                <Image src={`/assets/img/sponsor/sponsor2.png`} width={169} height={65} alt="img" />
               </div>
               <div className="sponsor_item">
-                <img src="assets/img/sponsor/sponsor3.png" alt="img" />
+                <Image src={`/assets/img/sponsor/sponsor3.png`} width={120} height={64} alt="img" />
               </div>
               <div className="sponsor_item">
-                <img src="assets/img/sponsor/sponsor4.png" alt="img" />
+                <Image src={`/assets/img/sponsor/sponsor4.png`} width={120} height={64} alt="img" />
               </div>
               <div className="sponsor_item">
-                <img src="assets/img/sponsor/sponsor2.png" alt="img" />
+                <Image src={`/assets/img/sponsor/sponsor2.png`} width={169} height={65} alt="img" />
               </div>
               <div className="sponsor_item">
-                <img src="assets/img/sponsor/sponsor4.png" alt="img" />
+                <Image src={`/assets/img/sponsor/sponsor4.png`} width={120} height={64} alt="img" />
               </div>
             </div>
           </div>
@@ -89,7 +90,7 @@ export default function TestimonialAreaOne() {
                     <div
                       className="head-part bg-transparent p-0 pb-1 mb-3 w-100 d-flex align-items-center d-inline-flex gap-2 justify-content-between">
                       <div className="d-inline-flex align-items-center gap-xxl-3 gap-2">
-                        <img src="assets/img/testimonial/testi-author.png" alt="img"
+                        <Image src={`/assets/img/testimonial/testi-author.png`} width={64} height={64} alt="img"
                           className="rounded-2" />
                         <div className="cont">
                           <div className="fs-20px text-white heading-font lh-1 fw-bold mb-1">
@@ -100,7 +101,7 @@ export default function TestimonialAreaOne() {
                           </p>
                         </div>
                       </div>
-                      <img src="assets/img/testimonial/author-badge1.png" alt="img" className="quote" />
+                      <Image src={`/assets/img/testimonial/author-badge1.png`} width={64} height={64} alt="img" className="quote" />
                     </div>
                     <div className="cont-box border black-bg p-xxl-4 p-3">
                       <p className="text-white mb-4">
@@ -115,7 +116,7 @@ export default function TestimonialAreaOne() {
                           <i className="fas fa-star ratting"></i>
                           <i className="fas fa-star ratting"></i>
                         </div>
-                        <span className="text-white opacity-75">//05 Rating</span>
+                        <span className="text-white opacity-75">{"//05"} Rating</span>
                       </div>
                     </div>
                   </div>
@@ -125,7 +126,7 @@ export default function TestimonialAreaOne() {
                     <div
                       className="head-part bg-transparent p-0 pb-1 mb-3 w-100 d-flex align-items-center d-inline-flex gap-2 justify-content-between">
                       <div className="d-inline-flex align-items-center gap-xxl-3 gap-2">
-                        <img src="assets/img/testimonial/testi-author2.png" alt="img"
+                        <Image src={`/assets/img/testimonial/testi-author2.png`} width={64} height={64} alt="img"
                           className="rounded-2" />
                         <div className="cont">
                           <div className="fs-20px text-white heading-font lh-1 fw-bold mb-1">
@@ -136,7 +137,7 @@ export default function TestimonialAreaOne() {
                           </p>
                         </div>
                       </div>
-                      <img src="assets/img/testimonial/author-badge2.png" alt="img" className="quote" />
+                      <Image src={`/assets/img/testimonial/author-badge2.png`} width={64} height={64} alt="img" className="quote" />
                     </div>
                     <div className="cont-box border black-bg p-xxl-4 p-3">
                       <p className="text-white mb-4">
@@ -151,7 +152,7 @@ export default function TestimonialAreaOne() {
                           <i className="fas fa-star ratting"></i>
                           <i className="fas fa-star ratting"></i>
                         </div>
-                        <span className="text-white opacity-75">//05 Rating</span>
+                        <span className="text-white opacity-75">{"//05"} Rating</span>
                       </div>
                     </div>
                   </div>
@@ -162,7 +163,7 @@ export default function TestimonialAreaOne() {
                     <div
                       className="head-part bg-transparent p-0 pb-1 mb-3 w-100 d-flex align-items-center d-inline-flex gap-2 justify-content-between">
                       <div className="d-inline-flex align-items-center gap-xxl-3 gap-2">
-                        <img src="assets/img/testimonial/testi-author.png" alt="img"
+                        <Image src={`/assets/img/testimonial/testi-author.png`} width={64} height={64} alt="img"
                           className="rounded-2" />
                         <div className="cont">
                           <div className="fs-20px text-white heading-font lh-1 fw-bold mb-1">
@@ -173,7 +174,7 @@ export default function TestimonialAreaOne() {
                           </p>
                         </div>
                       </div>
-                      <img src="assets/img/testimonial/author-badge1.png" alt="img" className="quote" />
+                      <Image src={`/assets/img/testimonial/author-badge1.png`} width={64} height={64} alt="img" className="quote" />
                     </div>
                     <div className="cont-box border black-bg p-xxl-4 p-3">
                       <p className="text-white mb-4">
@@ -188,7 +189,7 @@ export default function TestimonialAreaOne() {
                           <i className="fas fa-star ratting"></i>
                           <i className="fas fa-star ratting"></i>
                         </div>
-                        <span className="text-white opacity-75">//05 Rating</span>
+                        <span className="text-white opacity-75">{"//05"} Rating</span>
                       </div>
                     </div>
                   </div>
@@ -198,7 +199,7 @@ export default function TestimonialAreaOne() {
                     <div
                       className="head-part bg-transparent p-0 pb-1 mb-3 w-100 d-flex align-items-center d-inline-flex gap-2 justify-content-between">
                       <div className="d-inline-flex align-items-center gap-xxl-3 gap-2">
-                        <img src="assets/img/testimonial/testi-author2.png" alt="img"
+                        <Image src={`/assets/img/testimonial/testi-author2.png`} width={64} height={64} alt="img"
                           className="rounded-2" />
                         <div className="cont">
                           <div className="fs-20px text-white heading-font lh-1 fw-bold mb-1">
@@ -209,7 +210,7 @@ export default function TestimonialAreaOne() {
                           </p>
                         </div>
                       </div>
-                      <img src="assets/img/testimonial/author-badge2.png" alt="img" className="quote" />
+                      <Image src={`/assets/img/testimonial/author-badge2.png`} width={64} height={64} alt="img" className="quote" />
                     </div>
                     <div className="cont-box border black-bg p-xxl-4 p-3">
                       <p className="text-white mb-4">
@@ -224,7 +225,7 @@ export default function TestimonialAreaOne() {
                           <i className="fas fa-star ratting"></i>
                           <i className="fas fa-star ratting"></i>
                         </div>
-                        <span className="text-white opacity-75">//05 Rating</span>
+                        <span className="text-white opacity-75">{"//05"} Rating</span>
                       </div>
                     </div>
                   </div>

@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 
 import { useEffect, useRef } from "react";
@@ -69,7 +70,7 @@ export default function PortfolioAreaOne() {
 							</div>
 							<div className="wroking-service-card">
 								<Link href="/project-details" className="thumb">
-									<img src="assets/img/thumbnail/work1.png" alt="img" />
+									<Image src={`/assets/img/thumbnail/work1.png`} width={372} height={392} alt="img" />
 								</Link>
 								<div className="content">
 									<div className="mb-xxl-5 mb-4">
@@ -119,7 +120,7 @@ export default function PortfolioAreaOne() {
 							</div>
 							<div className="wroking-service-card">
 								<Link href="/project-details" className="thumb">
-									<img src="assets/img/thumbnail/work2.png" alt="img" />
+									<Image src={`/assets/img/thumbnail/work2.png`} width={344} height={412} alt="img" />
 								</Link>
 								<div className="content">
 									<div className="mb-xxl-5 mb-4">
@@ -169,7 +170,7 @@ export default function PortfolioAreaOne() {
 							</div>
 							<div className="wroking-service-card">
 								<Link href="/project-details" className="thumb">
-									<img src="assets/img/thumbnail/work23.png" alt="img" />
+									<Image src={`/assets/img/thumbnail/work23.png`} width={312} height={412} alt="img" />
 								</Link>
 								<div className="content">
 									<div className="mb-xxl-5 mb-4">

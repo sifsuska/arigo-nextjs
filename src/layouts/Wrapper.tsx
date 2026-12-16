@@ -2,10 +2,10 @@
 
 import AnimationProvider from "@/hooks/AnimationProvider";
 import { animationCreate } from "@/utils/utils";
-import { useEffect } from "react";
+import { ReactNode, useEffect } from "react";
 
 
-const Wrapper = ({ children }: any) => {
+const Wrapper = ({ children }: { children: ReactNode }) => {
   useEffect(() => {
     // animation
     const timer = setTimeout(() => {

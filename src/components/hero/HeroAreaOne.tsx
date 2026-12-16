@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import Count from "../common/Count";
 import { Autoplay } from "swiper/modules";
@@ -23,14 +24,14 @@ export default function HeroAreaOne() {
                         Designing Brands That Stand
                         <span className="d-flex fs-32px heading-font text-white align-items-center gap-2">
                           Out and Connect
-                          <img src="assets/img/banner/drive.png" alt="img" className="drive" />
+                          <Image src={`/assets/img/banner/drive.png`} width={93} height={6} alt="img" className="drive" />
                         </span>
                       </span>
                       <h1 className="h-title pt-lg-0 pt-2 white fw_700 visible-slowly-bottom"
                         data-wow-delay="0.7s">
                         <span>CREATIVE</span>
                         <span className="d-flex align-items-center">
-                          <img src="assets/img/banner/hero-circle.png" alt="img"
+                          <Image src={`/assets/img/banner/hero-circle.png`} width={122} height={120} alt="img"
                             className="text-circle cir36" />
                           DESIGN STUDIO
                         </span>
@@ -132,33 +133,33 @@ export default function HeroAreaOne() {
                     
                       <SwiperSlide className="swiper-slide">
                         <div className="slide-inner">
-                          <img src="assets/img/banner/hero-sl1.png" alt="img" />
+                          <Image src={`/assets/img/banner/hero-sl1.png`} width={400} height={430} alt="img" />
                         </div>
                       </SwiperSlide>
                       <SwiperSlide className="swiper-slide">
                         <div className="slide-inner">
-                          <img src="assets/img/banner/hero-sl2.png" alt="" />
+                          <Image src={`/assets/img/banner/hero-sl2.png`} width={400} height={430} alt="" />
                         </div>
                       </SwiperSlide>
                       <SwiperSlide className="swiper-slide">
                         <div className="slide-inner">
-                          <img src="assets/img/banner/hero-sl3.png" alt="" />
+                          <Image src={`/assets/img/banner/hero-sl3.png`} width={400} height={430} alt="" />
                         </div>
                       </SwiperSlide>
                     
                       <SwiperSlide className="swiper-slide">
                         <div className="slide-inner">
-                          <img src="assets/img/banner/hero-sl1.png" alt="img" />
+                          <Image src={`/assets/img/banner/hero-sl1.png`} width={400} height={430} alt="img" />
                         </div>
                       </SwiperSlide>
                       <SwiperSlide className="swiper-slide">
                         <div className="slide-inner">
-                          <img src="assets/img/banner/hero-sl2.png" alt="" />
+                          <Image src={`/assets/img/banner/hero-sl2.png`} width={400} height={430} alt="" />
                         </div>
                       </SwiperSlide>
                       <SwiperSlide className="swiper-slide">
                         <div className="slide-inner">
-                          <img src="assets/img/banner/hero-sl3.png" alt="" />
+                          <Image src={`/assets/img/banner/hero-sl3.png`} width={400} height={430} alt="" />
                         </div>
                       </SwiperSlide>
               
@@ -172,32 +173,4 @@ export default function HeroAreaOne() {
       {/* <!-- Banner Section Start --> */}
     </>
   )
-}
-
-
-const s = {
-			loop: true,
-			slidesPerView: 3,
-			spaceBetween: -120,
-			speed: 1200,
-			autoplay: {
-				delay: 2500,
-				disableOnInteraction: false,
-			},
-
-			grabCursor: true,
-
-			breakpoints: {
-				0: {
-					spaceBetween: -40,
-				},
-
-				768: {
-					spaceBetween: -80,
-				},
-
-				1200: {
-					spaceBetween: -120,
-				},
-			},
-		}
+}

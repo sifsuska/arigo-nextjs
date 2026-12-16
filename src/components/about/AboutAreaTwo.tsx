@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Count from "../common/Count";
 
@@ -11,13 +12,13 @@ export default function AboutAreaTwo() {
             <div className="col-lg-6">
               <div className="thumb-wrap">
                 <div className="thumb mb-lg-4 mb-3">
-                  <img src="assets/img/about/about-thumb2.png" alt="img" className="mimg" />
+                  <Image src={`/assets/img/about/about-thumb2.png`} width={648} height={492} alt="img" className="mimg" />
                   <div className="about-text-box d-center">
                     <div className="text-circle__box d-center">
                       <div className="icon">
-                        <img src="assets/img/about/text-grop.png" alt="img" />
+                        <Image src={`/assets/img/about/text-grop.png`} width={45} height={45} alt="img" />
                       </div>
-                      <img src="assets/img/about/about-circle-text.png" alt="img"
+                      <Image src={`/assets/img/about/about-circle-text.png`} width={120} height={118} alt="img"
                         className="circle__text cir36" />
                     </div>
                   </div>

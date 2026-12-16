@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function TeamAreaThree() {
@@ -5,7 +6,7 @@ export default function TeamAreaThree() {
     <>
       {/* <!-- team Section Start --> */}
       <section className="team-section-03 section-padding fix">
-        <img src="assets/img/blog/blog-circle.png" alt="img" className="circle-ele cir36" />
+        <Image src={`/assets/img/blog/blog-circle.png`} width={198} height={198} alt="img" className="circle-ele cir36" />
         <div className="container">
           <div className="mb-xl-3">
             <div
@@ -34,13 +35,13 @@ export default function TeamAreaThree() {
                 data-wow-delay="0.5s">
                 <div className="client-all">
                   <span className="icon">
-                    <img src="assets/img/banner/client-p1.png" alt="img" className="rounded-circle" />
+                    <Image src={`/assets/img/banner/client-p1.png`} width={56} height={56} alt="img" className="rounded-circle" />
                   </span>
                   <span className="icon">
-                    <img src="assets/img/banner/client-p2.png" alt="img" className="rounded-circle border" />
+                    <Image src={`/assets/img/banner/client-p2.png`} width={56} height={56} alt="img" className="rounded-circle border" />
                   </span>
                   <span className="icon">
-                    <img src="assets/img/banner/client-p3.png" alt="img" className="rounded-circle border" />
+                    <Image src={`/assets/img/banner/client-p3.png`} width={56} height={56} alt="img" className="rounded-circle border" />
                   </span>
                   <span className="icon icon_in">
                     <i className="fas fa-plus"></i>
@@ -55,7 +56,7 @@ export default function TeamAreaThree() {
           </div>
           <div className="team-wrapper-003">
             <div className="team-items rounded-pill t001 overflow-hidden wow fadeInUp" data-wow-delay="0.4s">
-              <img src="assets/img/team/team-single1.png" alt="img" />
+              <Image src={`/assets/img/team/team-single1.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -81,7 +82,7 @@ export default function TeamAreaThree() {
               </div>
             </div>
             <div className="team-items rounded-pill t002 overflow-hidden wow fadeInUp" data-wow-delay="0.5s">
-              <img src="assets/img/team/team-single2.png" alt="img" />
+              <Image src={`/assets/img/team/team-single2.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -107,7 +108,7 @@ export default function TeamAreaThree() {
               </div>
             </div>
             <div className="team-items rounded-pill t003 overflow-hidden wow fadeInUp" data-wow-delay="0.6s">
-              <img src="assets/img/team/team-single3.png" alt="img" />
+              <Image src={`/assets/img/team/team-single3.png`} width={295} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -133,7 +134,7 @@ export default function TeamAreaThree() {
               </div>
             </div>
             <div className="team-items rounded-pill t004 overflow-hidden wow fadeInUp" data-wow-delay="0.7s">
-              <img src="assets/img/team/team-single4.png" alt="img" />
+              <Image src={`/assets/img/team/team-single4.png`} width={295} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -159,7 +160,7 @@ export default function TeamAreaThree() {
               </div>
             </div>
             <div className="team-items rounded-pill t005 overflow-hidden wow fadeInUp" data-wow-delay="0.4s">
-              <img src="assets/img/team/team-single5.png" alt="img" />
+              <Image src={`/assets/img/team/team-single5.png`} width={295} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">

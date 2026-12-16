@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function FooterTwo() {
@@ -14,7 +15,7 @@ export default function FooterTwo() {
                   <div className="sarah-mitchel">
                     <div className="head mb-3 d-inline-flex align-items-center gap-xxl-3 gap-2">
                       <div className="thumb">
-                        <img src="assets/img/footer/sarah.png" alt="img" className="rounded-2" />
+                        <Image src={`/assets/img/footer/sarah.png`} width={120} height={120} alt="img" className="rounded-2" />
                       </div>
                       <div className="cont">
                         <div
@@ -125,19 +126,19 @@ export default function FooterTwo() {
               845, King Street Road,New York - 89654.
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               +1 (000) 437-5688
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               hello@arigo@gmail.com
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               457, New York - 89654.
@@ -148,19 +149,19 @@ export default function FooterTwo() {
               845, King Street Road,New York - 89654.
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               +1 (000) 437-5688
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               hello@arigo@gmail.com
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               457, New York - 89654.
@@ -171,19 +172,19 @@ export default function FooterTwo() {
               845, King Street Road,New York - 89654.
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               +1 (000) 437-5688
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               hello@arigo@gmail.com
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               457, New York - 89654.
@@ -194,19 +195,19 @@ export default function FooterTwo() {
               845, King Street Road,New York - 89654.
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               +1 (000) 437-5688
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               hello@arigo@gmail.com
             </div>
             <div className="marquee-icon p-0">
-              <img src="assets/img/footer/slide-line.png" alt="img" />
+              <Image src={`/assets/img/footer/slide-line.png`} width={107} height={16} alt="img" />
             </div>
             <div className="marquee-icon p-0 text-nowrap">
               457, New York - 89654.

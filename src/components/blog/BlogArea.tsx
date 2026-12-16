@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -15,7 +16,7 @@ export default function BlogArea() {
                 </h2>
                 <div className="mb-xxl-4 mb-3 d-flex justify-content-between gap-3 flex-wrap">
                   <div className="d-flex align-items-center gap-xxl-3 gap-2">
-                    <img src="assets/img/blog/blog-head.png" alt="img" className="rounded-circle" />
+                    <Image src={`/assets/img/blog/blog-head.png`} width={56} height={56} alt="img" className="rounded-circle" />
                     <div className="cont">
                       <div className="fs--18px lh-1 fw-bold mb-1">
                         Yurii Shepta
@@ -41,7 +42,7 @@ export default function BlogArea() {
                 </div>
                 <div className="img-single-hover">
                   <Link href="/blog-details" className="thumb d-block w-100 rounded-4">
-                    <img src="assets/img/blog/blog-g1.png" alt="img" className="w-100" />
+                    <Image src={`/assets/img/blog/blog-g1.png`} width={1370} height={563} sizes="100vw" alt="img" className="w-100" />
                   </Link>
                 </div>
               </div>
@@ -49,7 +50,7 @@ export default function BlogArea() {
             <div className="col-md-6">
               <div className="blog-g-items img-single-hover pb-1 wow fadeInUp" data-wow-delay="0.6s">
                 <Link href="/blog-details" className="thumb d-block w-100 rounded-4 mb-xxl-4 mb-3">
-                  <img src="assets/img/blog/blog-g2.png" alt="img" className="w-100" />
+                  <Image src={`/assets/img/blog/blog-g2.png`} width={669} height={324} alt="img" className="w-100" />
                 </Link>
                 <div className="border-bottom pb-4">
                   <div className="pb-xxl-1">
@@ -72,7 +73,7 @@ export default function BlogArea() {
                       </Link>
                     </h4>
                     <div className="d-flex align-items-center gap-xxl-3 gap-2">
-                      <img src="assets/img/blog/blog-marketing.png" alt="img" className="rounded-circle" />
+                      <Image src={`/assets/img/blog/blog-marketing.png`} width={48} height={48} alt="img" className="rounded-circle" />
                       <div className="cont">
                         <div className="fs--18px lh-1 fw-bold mb-1">
                           James Anderson
@@ -89,7 +90,7 @@ export default function BlogArea() {
             <div className="col-md-6">
               <div className="blog-g-items img-single-hover pb-1 wow fadeInUp" data-wow-delay="0.7s">
                 <Link href="/blog-details" className="thumb d-block w-100 rounded-4 mb-xxl-4 mb-3">
-                  <img src="assets/img/blog/blog-g3.png" alt="img" className="w-100" />
+                  <Image src={`/assets/img/blog/blog-g3.png`} width={669} height={324} alt="img" className="w-100" />
                 </Link>
                 <div className="border-bottom pb-4">
                   <div className="pb-xxl-1">
@@ -112,7 +113,7 @@ export default function BlogArea() {
                       </Link>
                     </h4>
                     <div className="d-flex align-items-center gap-xxl-3 gap-2">
-                      <img src="assets/img/blog/blog-marketing.png" alt="img" className="rounded-circle" />
+                      <Image src={`/assets/img/blog/blog-marketing.png`} width={48} height={48} alt="img" className="rounded-circle" />
                       <div className="cont">
                         <div className="fs--18px lh-1 fw-bold mb-1">
                           James Anderson
@@ -129,7 +130,7 @@ export default function BlogArea() {
             <div className="col-md-6">
               <div className="blog-g-items img-single-hover pb-1 wow fadeInUp" data-wow-delay="0.8s">
                 <Link href="/blog-details" className="thumb d-block w-100 rounded-4 mb-xxl-4 mb-3">
-                  <img src="assets/img/blog/blog-g4.png" alt="img" className="w-100" />
+                  <Image src={`/assets/img/blog/blog-g4.png`} width={669} height={324} alt="img" className="w-100" />
                 </Link>
                 <div className="border-bottom pb-4">
                   <div className="pb-xxl-1">
@@ -152,7 +153,7 @@ export default function BlogArea() {
                       </Link>
                     </h4>
                     <div className="d-flex align-items-center gap-xxl-3 gap-2">
-                      <img src="assets/img/blog/blog-marketing.png" alt="img" className="rounded-circle" />
+                      <Image src={`/assets/img/blog/blog-marketing.png`} width={48} height={48} alt="img" className="rounded-circle" />
                       <div className="cont">
                         <div className="fs--18px lh-1 fw-bold mb-1">
                           James Anderson
@@ -169,7 +170,7 @@ export default function BlogArea() {
             <div className="col-md-6">
               <div className="blog-g-items img-single-hover pb-1 wow fadeInUp" data-wow-delay="0.9s">
                 <Link href="/blog-details" className="thumb d-block w-100 rounded-4 mb-xxl-4 mb-3">
-                  <img src="assets/img/blog/blog-g5.png" alt="img" className="w-100" />
+                  <Image src={`/assets/img/blog/blog-g5.png`} width={669} height={324} alt="img" className="w-100" />
                 </Link>
                 <div className="border-bottom pb-4">
                   <div className="pb-xxl-1">
@@ -192,7 +193,7 @@ export default function BlogArea() {
                       </Link>
                     </h4>
                     <div className="d-flex align-items-center gap-xxl-3 gap-2">
-                      <img src="assets/img/blog/blog-marketing.png" alt="img" className="rounded-circle" />
+                      <Image src={`/assets/img/blog/blog-marketing.png`} width={48} height={48} alt="img" className="rounded-circle" />
                       <div className="cont">
                         <div className="fs--18px lh-1 fw-bold mb-1">
                           James Anderson
@@ -209,7 +210,7 @@ export default function BlogArea() {
             <div className="col-md-6">
               <div className="blog-g-items img-single-hover pb-1 wow fadeInUp" data-wow-delay="1s">
                 <Link href="/blog-details" className="thumb d-block w-100 rounded-4 mb-xxl-4 mb-3">
-                  <img src="assets/img/blog/blog-g6.png" alt="img" className="w-100" />
+                  <Image src={`/assets/img/blog/blog-g6.png`} width={669} height={324} alt="img" className="w-100" />
                 </Link>
                 <div className="border-bottom pb-4">
                   <div className="pb-xxl-1">
@@ -232,7 +233,7 @@ export default function BlogArea() {
                       </Link>
                     </h4>
                     <div className="d-flex align-items-center gap-xxl-3 gap-2">
-                      <img src="assets/img/blog/blog-marketing.png" alt="img" className="rounded-circle" />
+                      <Image src={`/assets/img/blog/blog-marketing.png`} width={48} height={48} alt="img" className="rounded-circle" />
                       <div className="cont">
                         <div className="fs--18px lh-1 fw-bold mb-1">
                           James Anderson
@@ -249,7 +250,7 @@ export default function BlogArea() {
             <div className="col-md-6">
               <div className="blog-g-items img-single-hover pb-1 wow fadeInUp" data-wow-delay="1s">
                 <Link href="/blog-details" className="thumb d-block w-100 rounded-4 mb-xxl-4 mb-3">
-                  <img src="assets/img/blog/blog-g7.png" alt="img" className="w-100" />
+                  <Image src={`/assets/img/blog/blog-g7.png`} width={669} height={324} alt="img" className="w-100" />
                 </Link>
                 <div className="border-bottom pb-4">
                   <div className="pb-xxl-1">
@@ -272,7 +273,7 @@ export default function BlogArea() {
                       </Link>
                     </h4>
                     <div className="d-flex align-items-center gap-xxl-3 gap-2">
-                      <img src="assets/img/blog/blog-marketing.png" alt="img" className="rounded-circle" />
+                      <Image src={`/assets/img/blog/blog-marketing.png`} width={48} height={48} alt="img" className="rounded-circle" />
                       <div className="cont">
                         <div className="fs--18px lh-1 fw-bold mb-1">
                           James Anderson

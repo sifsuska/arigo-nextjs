@@ -20,7 +20,7 @@ export default function AnimationProvider() {
     const tiltElements = document.getElementsByClassName("tilt");
 
     if (tiltElements.length > 0) {
-      VanillaTilt.init(tiltElements as any, {
+      VanillaTilt.init(Array.from(tiltElements) as HTMLElement[], {
         reverse: true,
         max: 15,
         speed: 400,
@@ -236,7 +236,7 @@ export default function AnimationProvider() {
       document.getElementsByClassName("btn-vivacity");
 
     if (btnVivacity.length > 0) {
-      VanillaTilt.init(btnVivacity as any, {
+      VanillaTilt.init(Array.from(btnVivacity) as HTMLElement[], {
         max: 14,
         speed: 2800,
         perspective: 500,
@@ -250,10 +250,11 @@ export default function AnimationProvider() {
       document.getElementsByClassName("box-style");
 
     Array.from(boxStyles).forEach((element) => {
-      element.addEventListener("mousemove", (e: any) => {
+      element.addEventListener("mousemove", (e) => {
+        const { offsetX, offsetY } = e as MouseEvent;
         element.setAttribute(
           "style",
-          `--x:${e.offsetX}px; --y:${e.offsetY}px`
+          `--x:${offsetX}px; --y:${offsetY}px`
         );
       });
     });

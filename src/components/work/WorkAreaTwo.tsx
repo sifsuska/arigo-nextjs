@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -20,7 +21,7 @@ export default function WorkAreaTwo() {
                 </div>
                 <div className="head-two d-flex gap-xxl-3 gap-lg-2 gap-1 flex-lg-nowrap flex-wrap wow fadeInUp"
                   data-wow-delay="0.6s">
-                  <span className="ab"><img src="assets/img/element/drive-theme.png" alt="img"
+                  <span className="ab"><Image src={`/assets/img/element/drive-theme.png`} width={88} height={8} alt="img"
                     className="d-md-block d-none" /> Work</span>
                   <p>
                     We deliver strategic, creative, and performance-driven marketing services focused on
@@ -46,7 +47,7 @@ export default function WorkAreaTwo() {
             <div className="col-lg-7 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
               <div className="wroking-service-item02">
                 <Link href="/blog-details" className="thumb">
-                  <img src="assets/img/project/service-wrok1.png" alt="img" />
+                  <Image src={`/assets/img/project/service-wrok1.png`} width={888} height={500} sizes="100vw" alt="img" />
                   <span className="fs-32px fw-semibold date-badge z-2">
                     01<small className="fs--18px opacity-50 pra-clr fw-medium">/05</small>
                   </span>
@@ -68,7 +69,7 @@ export default function WorkAreaTwo() {
             <div className="col-lg-5 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
               <div className="wroking-service-item02">
                 <Link href="/blog-details" className="thumb">
-                  <img src="assets/img/project/service-wrok2.png" alt="img" />
+                  <Image src={`/assets/img/project/service-wrok2.png`} width={528} height={388} alt="img" />
                   <span className="fs-32px fw-semibold date-badge z-2">
                     02<small className="fs--18px opacity-50 pra-clr fw-medium">/05</small>
                   </span>
@@ -90,7 +91,7 @@ export default function WorkAreaTwo() {
             <div className="col-lg-5 col-md-6 wow fadeInUp" data-wow-delay="0.9s">
               <div className="wroking-service-item02">
                 <Link href="/blog-details" className="thumb">
-                  <img src="assets/img/project/service-wrok3.png" alt="img" />
+                  <Image src={`/assets/img/project/service-wrok3.png`} width={528} height={388} alt="img" />
                   <span className="fs-32px fw-semibold date-badge z-2">
                     03<small className="fs--18px opacity-50 pra-clr fw-medium">/05</small>
                   </span>
@@ -112,7 +113,7 @@ export default function WorkAreaTwo() {
             <div className="col-lg-7 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
               <div className="wroking-service-item02">
                 <Link href="/blog-details" className="thumb">
-                  <img src="assets/img/project/service-wrok4.png" alt="img" />
+                  <Image src={`/assets/img/project/service-wrok4.png`} width={888} height={500} sizes="100vw" alt="img" />
                   <span className="fs-32px fw-semibold date-badge z-2">
                     04<small className="fs--18px opacity-50 pra-clr fw-medium">/05</small>
                   </span>

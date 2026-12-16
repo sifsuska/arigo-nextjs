@@ -1,22 +1,7 @@
 "use client";
+import Image from "next/image";
 import { Autoplay, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
-
-
-const s = {
-  spaceBetween: 30,
-  speed: 1500,
-  loop: true,
-  centeredSlides: true,
-  autoplay: {
-    delay: 1000,
-    disableOnInteraction: false,
-  },
-  navigation: {
-    nextEl: ".partner-prev",
-    prevEl: ".partner-next",
-  },
-}
 export default function BrandAreaThree() {
   return (
     <>
@@ -71,63 +56,63 @@ export default function BrandAreaThree() {
 
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide01.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide01.png`} width={140} height={29} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide02.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide02.png`} width={114} height={31} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide03.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide03.png`} width={116} height={37} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide04.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide04.png`} width={115} height={37} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide05.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide05.png`} width={98} height={25} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide06.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide06.png`} width={98} height={25} alt="img" />
                 </div>
               </SwiperSlide>
 
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide01.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide01.png`} width={140} height={29} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide02.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide02.png`} width={114} height={31} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide03.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide03.png`} width={116} height={37} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide04.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide04.png`} width={115} height={37} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide05.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide05.png`} width={98} height={25} alt="img" />
                 </div>
               </SwiperSlide>
               <SwiperSlide className="swiper-slide">
                 <div className="sponsor-item03">
-                  <img src="assets/img/sponsor/s-slide06.png" alt="img" />
+                  <Image src={`/assets/img/sponsor/s-slide06.png`} width={98} height={25} alt="img" />
                 </div>
               </SwiperSlide>
 

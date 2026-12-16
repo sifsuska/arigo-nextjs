@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 
 export default function AwardsAreaTwo() {
@@ -5,7 +6,7 @@ export default function AwardsAreaTwo() {
     <>
       {/* <!-- awards Section Start --> */}
       <section className="awards-section bg-black section-padding fix">
-        <img src="assets/img/element/ele-drow.png" alt="img" className="ele-drow updowns" />
+        <Image src={`/assets/img/element/ele-drow.png`} width={208} height={240} alt="img" className="ele-drow updowns" />
         <div className="container container1370">
           <div className="award_this_wrapper">
             <div className="row g-4">

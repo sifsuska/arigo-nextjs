@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 
 export default function BreacrumbTwo() {
@@ -16,7 +17,7 @@ export default function BreacrumbTwo() {
             </h1>
             <div className="text-start flex-wrap d-flex align-items-center gap-lg-4 gap-3">
               <div className="d-flex align-items-center gap-2">
-                <img src="assets/img/blog/reply-user2.png" alt="img"
+                <Image src={`/assets/img/blog/reply-user2.png`} width={45} height={45} alt="img"
                   className="w-36 h-36 object-fit-cover rounded-circle" />
                 <div className="fs-six fw-bold heading-font opacity-75 text-white">
                   Polina Viola
@@ -28,7 +29,7 @@ export default function BreacrumbTwo() {
             </div>
           </div>
         </div>
-        <img src="assets/img/element/circle-opacity.png" alt="img" className="breadcrumb-cirlce cir36" />
+        <Image src={`/assets/img/element/circle-opacity.png`} width={184} height={184} alt="img" className="breadcrumb-cirlce cir36" />
       </section>
       {/* <!-- Banner Section Start --> */}
     </>

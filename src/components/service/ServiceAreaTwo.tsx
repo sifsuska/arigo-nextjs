@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
 
@@ -7,7 +8,7 @@ export default function ServiceAreaTwo() {
     
       {/* <!-- development Section Start --> */}
       <section className="development-section-unique bg-black fix section-padding">
-        <img src="assets/img/development/development-ele.png" alt="img" className="dev-ele d-md-block d-none updowns" />
+        <Image src={`/assets/img/development/development-ele.png`} width={357} height={357} alt="img" className="dev-ele d-md-block d-none updowns" />
         <div className="container">
           <div className="section-header-unique mb-48 d-flex justify-content-center gap-2">
             <div className="text-rot text-theme fw-bold fs-20px text-uppercase table-rotated-header wow fadeInUp"
@@ -60,7 +61,7 @@ export default function ServiceAreaTwo() {
                           className="text-uppercase mb-xxl-3 mb-2 d-flex align-items-center gap-xxl-3 gap-2 text-white">
                           <span className="serial text-capitalize fw-semibold">
                             <span className="sri text-white opacity-75 fw-medium">01</span>
-                            <img src="assets/img/development/arrow-left.png" alt="img"
+                            <Image src={`/assets/img/development/arrow-left.png`} width={30} height={25} alt="img"
                               className="arrow" />
                           </span>
                           <Link href="/service-details">
@@ -85,13 +86,13 @@ export default function ServiceAreaTwo() {
                     </div>
                   </div>
                   <Link href="/service-details" className="thumb">
-                    <img src="assets/img/development/development1.png" alt="" />
+                    <Image src={`/assets/img/development/development1.png`} width={335} height={136} alt="" />
                   </Link>
                 </div>
                 <div className="border-bottom border-in"></div>
                 <div className="development-items wow fadeInUp" data-wow-delay="0.7s">
                   <Link href="/service-details" className="thumb">
-                    <img src="assets/img/development/development2.png" alt="" />
+                    <Image src={`/assets/img/development/development2.png`} width={335} height={144} alt="" />
                   </Link>
                   <div className="content">
                     <div className="box">
@@ -100,7 +101,7 @@ export default function ServiceAreaTwo() {
                           className="text-uppercase mb-xxl-3 mb-2 d-flex align-items-center gap-xxl-3 gap-2 text-white">
                           <span className="serial text-capitalize fw-semibold">
                             <span className="sri text-white opacity-75 fw-medium">02</span>
-                            <img src="assets/img/development/arrow-left.png" alt="img"
+                            <Image src={`/assets/img/development/arrow-left.png`} width={30} height={25} alt="img"
                               className="arrow" />
                           </span>
                           <Link href="/service-details">
@@ -134,7 +135,7 @@ export default function ServiceAreaTwo() {
                           className="text-uppercase mb-xxl-3 mb-2 d-flex align-items-center gap-xxl-3 gap-2 text-white">
                           <span className="serial text-capitalize fw-semibold">
                             <span className="sri text-white opacity-75 fw-medium">03</span>
-                            <img src="assets/img/development/arrow-left.png" alt="img"
+                            <Image src={`/assets/img/development/arrow-left.png`} width={30} height={25} alt="img"
                               className="arrow" />
                           </span>
                           <Link href="/service-details">
@@ -159,7 +160,7 @@ export default function ServiceAreaTwo() {
                     </div>
                   </div>
                   <Link href="/service-details" className="thumb">
-                    <img src="assets/img/development/development3.png" alt="" />
+                    <Image src={`/assets/img/development/development3.png`} width={335} height={136} alt="" />
                   </Link>
                 </div>
                 <div className="border-bottom border-in"></div>

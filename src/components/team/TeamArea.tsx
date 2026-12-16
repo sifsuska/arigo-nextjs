@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -9,7 +10,7 @@ export default function TeamArea() {
         <div className="container">
           <div className="team-main-wrappper">
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single1.png" alt="img" />
+              <Image src={`/assets/img/team/team-single1.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -35,7 +36,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single2.png" alt="img" />
+              <Image src={`/assets/img/team/team-single2.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -61,7 +62,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single3.png" alt="img" />
+              <Image src={`/assets/img/team/team-single3.png`} width={295} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -87,7 +88,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single4.png" alt="img" />
+              <Image src={`/assets/img/team/team-single4.png`} width={295} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -113,7 +114,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single5.png" alt="img" />
+              <Image src={`/assets/img/team/team-single5.png`} width={295} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -139,7 +140,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single6.png" alt="img" />
+              <Image src={`/assets/img/team/team-single6.png`} width={295} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -165,7 +166,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single7.png" alt="img" />
+              <Image src={`/assets/img/team/team-single7.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -191,7 +192,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single8.png" alt="img" />
+              <Image src={`/assets/img/team/team-single8.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -217,7 +218,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single9.png" alt="img" />
+              <Image src={`/assets/img/team/team-single9.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">
@@ -243,7 +244,7 @@ export default function TeamArea() {
               </div>
             </div>
             <div className="team-items rounded-pill overflow-hidden">
-              <img src="assets/img/team/team-single10.png" alt="img" />
+              <Image src={`/assets/img/team/team-single10.png`} width={294} height={402} alt="img" />
               <div className="content-box d-center">
                 <div className="cont">
                   <div className="mb-xxl-5 mb-4 pb-xxl-1">

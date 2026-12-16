@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 export default function TeamDetailsArea() {
   return (
@@ -48,7 +49,7 @@ export default function TeamDetailsArea() {
             </div>
             <div className="col-md-4 col-xxl-6 col-lg-4">
               <div className="team-details-thumb w-100 rounded-pill">
-                <img src="assets/img/team/team-details-big.png" alt="img" className="w-100 rounded-pill" />
+                <Image src={`/assets/img/team/team-details-big.png`} width={669} height={924} sizes="100vw" alt="img" className="w-100 rounded-pill" />
               </div>
             </div>
             <div className="col-md-4 col-xxl-3 col-lg-4">

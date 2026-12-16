@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -39,12 +40,12 @@ export default function ServiceAreaOne() {
                 </h4>
               </div>
               <Link href="/service-details" className="thumb rounded-4 d-block">
-                <img src="assets/img/thumbnail/app-thumb.png" alt="img" className="rounded-4" />
+                <Image src={`/assets/img/thumbnail/app-thumb.png`} width={192} height={108} alt="img" className="rounded-4" />
               </Link>
             </div>
             <div className="bran_items items2 d-flex align-items-center justify-content-between gap-4">
               <Link href="/service-details" className="thumb rounded-4 d-block">
-                <img src="assets/img/thumbnail/design-thumb.png" alt="img" className="rounded-4" />
+                <Image src={`/assets/img/thumbnail/design-thumb.png`} width={192} height={116} alt="img" className="rounded-4" />
               </Link>
               <div className="content d-flex flex-row-reverse align-items-center gap-3">
                 <h3>
@@ -71,12 +72,12 @@ export default function ServiceAreaOne() {
                 </h4>
               </div>
               <Link href="/service-details" className="thumb rounded-4 d-block">
-                <img src="assets/img/thumbnail/guide-thumb.png" alt="img" className="rounded-4" />
+                <Image src={`/assets/img/thumbnail/guide-thumb.png`} width={232} height={247} alt="img" className="rounded-4" />
               </Link>
             </div>
             <div className="bran_items items4 d-flex align-items-center justify-content-between gap-4">
               <Link href="/service-details" className="thumb rounded-4 d-block">
-                <img src="assets/img/thumbnail/visual-thumb.png" alt="img" className="rounded-4" />
+                <Image src={`/assets/img/thumbnail/visual-thumb.png`} width={359} height={230} alt="img" className="rounded-4" />
               </Link>
               <div className="content d-flex flex-row-reverse align-items-center gap-3">
                 <h3>

@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import UseSticky from "@/hooks/UseSticky";
 import { useState } from "react";
@@ -21,7 +22,7 @@ export default function HeaderOne() {
           <div className="mega-menu-wrapper">
             <div className="header-main">
               <Link href="/" className="header-logo">
-                <img src="assets/img/logo/logo.png" alt="logo-img" />
+                <Image src={`/assets/img/logo/logo.png`} width={250} height={75} alt="logo-img" />
               </Link>
               <div className="mean__menu-wrapper d-lg-none d-block">
                 <div className="main-menu">
@@ -38,13 +39,13 @@ export default function HeaderOne() {
                 </div>
                 <a href="#"
                   className="d-sm-flex d-none align-items-center gap-2 fs-seven fw-normal text-white opacity-75">
-                  <img src="assets/img/icon/envelop.png" alt="img" />
+                  <Image src={`/assets/img/icon/envelop.png`} width={23} height={20} alt="img" />
                   arigo@mail.com
                 </a>
                 <div
                   className="header__hamburger d-flex align-items-center gap-2 fs-seven fw-semibold text-white heading-font my-auto">
                   <div className="sidebar__toggle" onClick={() => setOffCanvasOpen(true)}>
-                    <img src="assets/img/icon/bars.png" alt="icon" className="filter-white" />
+                    <Image src={`/assets/img/icon/bars.png`} width={28} height={18} alt="icon" className="filter-white" />
                   </div>
                   MENU
                 </div>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -10,7 +11,7 @@ export default function BlogDetailsArea() {
           <div className="row g-4">
             <div className="col-lg-12">
               <div className="blog-big-head-thumb rounded-4 w-100 position-relative">
-                <img src="assets/img/blog/blog-details-big1.png" alt="img" className="w-100 rounded-4" />
+                <Image src={`/assets/img/blog/blog-details-big1.png`} width={1370} height={650} sizes="100vw" alt="img" className="w-100 rounded-4" />
                 <div className="social-gray gap-xl-3 gap-2 d-flex align-items-center">
                   <a href="#" className="icon">
                     <i className="fa-brands fa-facebook"></i>
@@ -73,7 +74,7 @@ export default function BlogDetailsArea() {
                   </div>
                   <div className="col-12">
                     <div className="thumb w-100 rounded-4">
-                      <img src="assets/img/blog/blog-details-big2.png" alt="img" className="w-100 rounded-4" />
+                      <Image src={`/assets/img/blog/blog-details-big2.png`} width={901} height={462} sizes="100vw" alt="img" className="w-100 rounded-4" />
                     </div>
                   </div>
                   <div className="col-12">
@@ -87,7 +88,7 @@ export default function BlogDetailsArea() {
                   </div>
                   <div className="col-12">
                     <div className="quote__icon-box">
-                      <img src="assets/img/element/quote-top.png" alt="img" className="quote" />
+                      <Image src={`/assets/img/element/quote-top.png`} width={44} height={38} alt="img" className="quote" />
                       <p className="fw-medium">
                         This blog delivers clear, up-to-date insights on digital marketing trends. The
                         content is easy to understand,
@@ -137,7 +138,7 @@ export default function BlogDetailsArea() {
                       <div
                         className="user-thumb-area-grop flex-sm-nowrap flex-wrap gap-3 d-flex align-items-center gap-xxl-4 gap-xl-3 gap-2">
                         <div className="user-img">
-                          <img src="assets/img/blog/alister-user.png" alt="img" />
+                          <Image src={`/assets/img/blog/alister-user.png`} width={124} height={124} alt="img" />
                         </div>
                         <div
                           className="author-info justify-content-start align-items-start text-start flex-column">
@@ -158,7 +159,7 @@ export default function BlogDetailsArea() {
                     </div>
                     <div className="replay-area-item align-items-start mb-4 pb-xl-2">
                       <div className="thumbs">
-                        <img src="assets/img/blog/reply-user1.png" alt="img" />
+                        <Image src={`/assets/img/blog/reply-user1.png`} width={48} height={48} alt="img" />
                       </div>
                       <div className="content">
                         <div
@@ -175,7 +176,7 @@ export default function BlogDetailsArea() {
                           </button>
                         </div>
                         <p className="fw-medium pra-clr">
-                          Best theme I've ever worked with — it's basically 50+ Themes in one, super
+                          Best theme I&apos;ve ever worked with — it&apos;s basically 50+ Themes in one, super
                           easy to customize,
                           beautiful starting layouts/templates for a variety of website needs.
                         </p>
@@ -183,7 +184,7 @@ export default function BlogDetailsArea() {
                     </div>
                     <div className="replay-area-item align-items-start middle mb-4">
                       <div className="thumbs">
-                        <img src="assets/img/blog/reply-user2.png" alt="img" />
+                        <Image src={`/assets/img/blog/reply-user2.png`} width={45} height={45} alt="img" />
                       </div>
                       <div className="content">
                         <div
@@ -200,7 +201,7 @@ export default function BlogDetailsArea() {
                           </button>
                         </div>
                         <p className="fw-medium pra-clr">
-                          The only thing I LOVE more than this theme and it's incredible options is
+                          The only thing I LOVE more than this theme and it&apos;s incredible options is
                           the support
                           team! Th are freakin AMAZEBALLS!
                         </p>
@@ -354,7 +355,7 @@ export default function BlogDetailsArea() {
                   <div className="d-flex flex-column gap-4">
                     <div className="recent-right-item">
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/recent-blog1.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/recent-blog1.png`} width={80} height={80} alt="img" className="w-100" />
                       </Link>
                       <div className="cont">
                         <div className="d-flex mb-1 fs-seven text-theme fw-medium align-items-center gap-2">
@@ -369,7 +370,7 @@ export default function BlogDetailsArea() {
                     <div className="border-bottom"></div>
                     <div className="recent-right-item">
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/recent-blog2.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/recent-blog2.png`} width={80} height={80} alt="img" className="w-100" />
                       </Link>
                       <div className="cont">
                         <div className="d-flex mb-1 fs-seven text-theme fw-medium align-items-center gap-2">
@@ -384,7 +385,7 @@ export default function BlogDetailsArea() {
                     <div className="border-bottom"></div>
                     <div className="recent-right-item">
                       <Link href="/blog-details" className="thumb w-100 d-block">
-                        <img src="assets/img/blog/recent-blog3.png" alt="img" className="w-100" />
+                        <Image src={`/assets/img/blog/recent-blog3.png`} width={80} height={80} alt="img" className="w-100" />
                       </Link>
                       <div className="cont">
                         <div className="d-flex mb-1 fs-seven text-theme fw-medium align-items-center gap-2">

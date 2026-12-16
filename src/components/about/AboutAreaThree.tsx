@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Count from "../common/Count";
 
@@ -12,7 +13,7 @@ export default function AboutAreaThree() {
             <div className="row g-4">
               <div className="col-lg-4">
                 <div className="who-aboutus_left position-relative z-1">
-                  <img src="assets/img/element/fun-shape-ele.png" alt="img"
+                  <Image src={`/assets/img/element/fun-shape-ele.png`} width={606} height={639} alt="img"
                     className="w-100 z-n1 h-100 position-absolute bottom-0 start-0" />
                   <div className="who-badge-grop w-100">
                     <div className="who-badge updowns">
@@ -57,7 +58,7 @@ export default function AboutAreaThree() {
                   </h2>
                   <div className="about-thumb__grp3">
                     <div className="thumb1 wow fadeInUp" data-wow-delay="0.6s">
-                      <img src="assets/img/about/about3-v1.png" alt="img" />
+                      <Image src={`/assets/img/about/about3-v1.png`} width={190} height={172} alt="img" />
                     </div>
                     <div className="cont wow fadeInUp" data-wow-delay="0.7s">
                       <p className="mb-xxl-3 mb-lg-3 mb-md-2 mb-1">
@@ -80,7 +81,7 @@ export default function AboutAreaThree() {
                       </Link>
                     </div>
                     <div className="thumb2 wow fadeInUp" data-wow-delay="0.8s">
-                      <img src="assets/img/about/about3-v2.png" alt="img" />
+                      <Image src={`/assets/img/about/about3-v2.png`} width={408} height={336} alt="img" />
                     </div>
                   </div>
                 </div>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import FooterOne from "@/layouts/footers/FooterOne"
 import HeaderThree from "@/layouts/headers/HeaderThree"
 import { Metadata } from "next"
@@ -17,7 +18,7 @@ export default function NotFound() {
       <section className="error-section fix">
         <div className="container">
           <div className="error-thumb wow fadeInUp" data-wow-delay="0.4s">
-            <img src="assets/img/element/error.png" alt="img" />
+            <Image src={`/assets/img/element/error.png`} width={1594} height={538} sizes="100vw" alt="img" />
           </div>
           <div className="error-content">
             <h2 className="mb-sm-3 black-clr mb-2 wow fadeInUp wow fadeInUp" data-wow-delay="0.5s">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 
 export default function BreacrumbThree() {
@@ -28,7 +29,7 @@ export default function BreacrumbThree() {
             </div>
           </div>
         </div>
-        <img src="assets/img/element/circle-opacity.png" alt="img" className="breadcrumb-cirlce cir36" />
+        <Image src={`/assets/img/element/circle-opacity.png`} width={184} height={184} alt="img" className="breadcrumb-cirlce cir36" />
       </section>
       {/* <!-- Banner Section Start --> */}
     </>

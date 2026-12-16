@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function FooterThree() {
@@ -23,7 +24,7 @@ export default function FooterThree() {
                 <div>
                   <Link href="/" className="footer-logo-big d-block mb-3 wow fadeInUp"
                     data-wow-delay="0.5s">
-                    <img src="assets/img/logo/logo-big.png" alt="img" />
+                    <Image src={`/assets/img/logo/logo-big.png`} width={690} height={182} alt="img" />
                   </Link>
                   <p className="text-white opacity-75">
                     We’re a creative agency helping brands grow through strategy, design, and innovation.
@@ -125,7 +126,7 @@ export default function FooterThree() {
                   </Link>
                 </li>
                 <li className="text-white opacity-75 fs-seven fw-normal">
-                            //
+                            {"//"}
                 </li>
                 <li>
                   <Link href="/contact" className="text-white opacity-75 fs-seven fw-normal">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function HeroAreaTwo() {
@@ -15,11 +16,11 @@ export default function HeroAreaTwo() {
                     <span
                       className="strokes heading-font d-flex justify-content-lg-start justify-content-center align-items-center gap-2">
                       MARTIN
-                      <img src="assets/img/banner/herohand.png" alt="img" />
+                      <Image src={`/assets/img/banner/herohand.png`} width={77} height={76} alt="img" />
                     </span>
                     <span
                       className="titles d-flex justify-content-lg-start justify-content-center gap-xxl-3 gap-2 align-items-center">
-                      <img src="assets/img/banner/hi.png" alt="img" className="" />
+                      <Image src={`/assets/img/banner/hi.png`} width={100} height={100} alt="img" className="" />
                       ROBART
                     </span>
                   </div>
@@ -27,14 +28,14 @@ export default function HeroAreaTwo() {
                     <div className="client-inner mb-4 wow fadeInUp" data-wow-delay="0.5s">
                       <div className="client-all">
                         <span className="icon">
-                          <img src="assets/img/banner/client-p1.png" alt="img" className="rounded-circle" />
+                          <Image src={`/assets/img/banner/client-p1.png`} width={56} height={56} alt="img" className="rounded-circle" />
                         </span>
                         <span className="icon">
-                          <img src="assets/img/banner/client-p2.png" alt="img"
+                          <Image src={`/assets/img/banner/client-p2.png`} width={56} height={56} alt="img"
                             className="rounded-circle border" />
                         </span>
                         <span className="icon">
-                          <img src="assets/img/banner/client-p3.png" alt="img"
+                          <Image src={`/assets/img/banner/client-p3.png`} width={56} height={56} alt="img"
                             className="rounded-circle border" />
                         </span>
                         <span className="icon icon_in">
@@ -72,7 +73,7 @@ export default function HeroAreaTwo() {
                   Developer
                 </h1>
                 <div className="hero-thumb">
-                  <img src="assets/img/banner/hero-thumb2.png" alt="img" />
+                  <Image src={`/assets/img/banner/hero-thumb2.png`} width={688} height={1074} sizes="100vw" alt="img" />
                 </div>
               </div>
             </div>

@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useState } from "react";
 import UseSticky from "@/hooks/UseSticky";
 import Navmenu from "./Navmenu";
@@ -25,7 +26,7 @@ export default function HeaderThree({ style_2 }: HeaderThreeProps) {
           <div className="mega-menu-wrapper">
             <div className="header-main">
               <Link href="/" className="header-logo">
-                <img src="assets/img/logo/logo.png" alt="logo-img" />
+                <Image src={`/assets/img/logo/logo.png`} width={250} height={75} alt="logo-img" />
               </Link>
               <div className="mean__menu-wrapper d-none d-xl-block">
                 <div className="main-menu">
@@ -46,7 +47,7 @@ export default function HeaderThree({ style_2 }: HeaderThreeProps) {
                 </button>
                 <div className="header__hamburger d-xl-none d-block my-auto">
                   <div className="sidebar__toggle" onClick={() => setOffCanvasOpen(true)}>
-                    <img src="assets/img/icon/bars.png" alt="icon" className="" />
+                    <Image src={`/assets/img/icon/bars.png`} width={28} height={18} alt="icon" className="" />
                   </div>
                 </div>
               </div>

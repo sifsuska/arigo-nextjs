@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -35,9 +36,9 @@ export default function BlogAreaOne() {
                   <div className="news-thumb-area">
                     <Link href="/blog-details"
                       className="news-image image-box-effect position-relative overflow-hidden">
-                      <img src="assets/img/blog/blog-1.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog-1.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog-1.png" alt="img" className="w-100" />
+                      <Image src={`/assets/img/blog/blog-1.png`} width={784} height={468} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog-1.png`} width={784} height={468} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog-1.png`} width={784} height={468} alt="img" className="w-100" />
                     </Link>
                   </div>
                   <div className="news-content ab_ab p-4 m-xxl-3 position-absolute z-1 bottom-0 start-0">
@@ -59,9 +60,9 @@ export default function BlogAreaOne() {
                   <div className="news-thumb-area">
                     <Link href="/blog-details"
                       className="news-image image-box-effect position-relative overflow-hidden">
-                      <img src="assets/img/blog/blog-2.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog-2.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog-2.png" alt="img" className="w-100" />
+                      <Image src={`/assets/img/blog/blog-2.png`} width={376} height={240} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog-2.png`} width={376} height={240} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog-2.png`} width={376} height={240} alt="img" className="w-100" />
                     </Link>
                   </div>
                   <div className="news-content news-content1 rounded-bottom-4">
@@ -78,7 +79,7 @@ export default function BlogAreaOne() {
                     </div>
                     <Link href="/blog-details"
                       className="read-more white fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
-                      View details <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                      View details <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                     </Link>
                   </div>
                 </div>
@@ -88,9 +89,9 @@ export default function BlogAreaOne() {
                   <div className="news-thumb-area">
                     <Link href="/blog-details"
                       className="news-image image-box-effect position-relative overflow-hidden">
-                      <img src="assets/img/blog/blog3.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog3.png" alt="img" className="w-100 img" />
-                      <img src="assets/img/blog/blog3.png" alt="img" className="w-100" />
+                      <Image src={`/assets/img/blog/blog3.png`} width={376} height={240} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog3.png`} width={376} height={240} alt="img" className="w-100 img" />
+                      <Image src={`/assets/img/blog/blog3.png`} width={376} height={240} alt="img" className="w-100" />
                     </Link>
                   </div>
                   <div className="news-content news-content1 rounded-bottom-4">
@@ -106,7 +107,7 @@ export default function BlogAreaOne() {
                     </div>
                     <Link href="/blog-details"
                       className="read-more white fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
-                      View details <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                      View details <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                     </Link>
                   </div>
                 </div>

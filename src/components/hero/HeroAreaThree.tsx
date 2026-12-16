@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -14,7 +15,7 @@ export default function HeroAreaThree() {
                   <h1>
                     Marketing
                   </h1>
-                  <img src="assets/img/banner/video-shape.png" alt="img" className="cir36 video_tree" />
+                  <Image src={`/assets/img/banner/video-shape.png`} width={173} height={150} alt="img" className="cir36 video_tree" />
                   <div className="d-flex flex-column gap-xxl-3 gap-3">
                     <Link href="/service" className="arrow_in fs--18px text-white d-flex gap-2">
                       UX/UI Design
@@ -31,7 +32,7 @@ export default function HeroAreaThree() {
                   </div>
                 </div>
                 <div className="studio-text">
-                  <img src="assets/img/banner/text-tree.png" alt="img" className="tree-icon d-sm-block d-none" />
+                  <Image src={`/assets/img/banner/text-tree.png`} width={346} height={338} alt="img" className="tree-icon d-sm-block d-none" />
                   <div className="cont">
                     <h2 className="mb-lg-4 mb-3 pb-xxl-1">studio</h2>
                     <p className="text-white opacity-75 mb-48">
@@ -53,7 +54,7 @@ export default function HeroAreaThree() {
                 We Deliver Performance-Focused Digital <br /> Marketing Solutions.
               </div>
               <div className="hero-social-area3">
-                <img src="assets/img/banner/social-line.png" alt="img" className="s-line" />
+                <Image src={`/assets/img/banner/social-line.png`} width={3} height={100} alt="img" className="s-line" />
                 <div className="social-white gap-xl-3 gap-2 d-flex flex-md-column align-items-center">
                   <a href="#" className="icon">
                     <i className="fa-brands fa-facebook"></i>
@@ -73,9 +74,9 @@ export default function HeroAreaThree() {
           </div>
         </div>
         <div className="thumb-small-pos d-md-block d-none">
-          <img src="assets/img/banner/hero-thumb-big.png" alt="img" />
+          <Image src={`/assets/img/banner/hero-thumb-big.png`} width={1921} height={1080} sizes="100vw" alt="img" />
         </div>
-        <img src="assets/img/banner/sqare-shape.png" alt="img" className="square updowns" />
+        <Image src={`/assets/img/banner/sqare-shape.png`} width={88} height={88} alt="img" className="square updowns" />
       </section>
       {/* <!-- Banner Section Start --> */}
     </>

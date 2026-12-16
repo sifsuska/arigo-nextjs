@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -61,7 +62,7 @@ export default function FooterOne() {
                   </li>
                 </ul>
                 <Link href="/" className="footer-logo-big wow fadeInUp" data-wow-delay="0.5s">
-                  <img src="assets/img/logo/logo-big.png" alt="img" />
+                  <Image src={`/assets/img/logo/logo-big.png`} width={690} height={182} alt="img" />
                 </Link>
               </div>
             </div>
@@ -79,7 +80,7 @@ export default function FooterOne() {
                   Terms & Conditions
                 </Link>
                 <Link href="/contact">
-                            //
+                            {"//"}
                 </Link>
                 <Link href="/contact">
                   Privacy Policy

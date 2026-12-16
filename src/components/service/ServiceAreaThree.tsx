@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 interface ServiceAreaThreeProps {
@@ -9,7 +10,7 @@ export default function ServiceAreaThree({ style_2 }: ServiceAreaThreeProps) {
     <>
       {/* <!-- drive growth Section Start --> */}
       <section className="drive-growth-section recent-word-section section-padding fix">
-        <img src="assets/img/blog/blog-circle.png" alt="img" className="circle-ele cir36" />
+        <Image src={`/assets/img/blog/blog-circle.png`} width={198} height={198} alt="img" className="circle-ele cir36" />
         <div className="container">
           <div
             className="d-flex flex-md-nowrap gap-2 border-bottom pb-xl-5 pb-4 flex-wrap align-items-end justify-content-center gap-4 mb-48">
@@ -22,7 +23,7 @@ export default function ServiceAreaThree({ style_2 }: ServiceAreaThreeProps) {
                 <div className="head-two d-flex align-items-center gap-xxl-3 gap-lg-2 gap-1 flex-md-nowrap flex-wrap wow fadeInUp"
                   data-wow-delay="0.6s">
                   <span className="ab text-nowrap">Drive Growth</span>
-                  <img src="assets/img/element/text-snak.png" alt="img" className="pt-4 d-lg-block d-none mt-4" />
+                  <Image src={`/assets/img/element/text-snak.png`} width={78} height={10} alt="img" className="pt-4 d-lg-block d-none mt-4" />
                   <p className="text-start">
                     We deliver strategic, creative, and performance-driven marketing services focused on
                     scaling brands, increasing
@@ -66,10 +67,10 @@ export default function ServiceAreaThree({ style_2 }: ServiceAreaThreeProps) {
               </div>
               <div className="drive-thumb-wrap gap-2 d-flex align-items-center justify-content-between w-100">
                 <Link href="/service-details" className="thumb1 d-block">
-                  <img src="assets/img/thumbnail/drive-thumb1.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb1.png`} width={300} height={400} alt="img" />
                 </Link>
                 <Link href="/service-details" className="thumb2 d-block">
-                  <img src="assets/img/thumbnail/drive-thumb2.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb2.png`} width={300} height={400} alt="img" />
                 </Link>
               </div>
             </div>
@@ -95,10 +96,10 @@ export default function ServiceAreaThree({ style_2 }: ServiceAreaThreeProps) {
               </div>
               <div className="drive-thumb-wrap gap-2 d-flex align-items-center justify-content-between w-100">
                 <div className="thumb1">
-                  <img src="assets/img/thumbnail/drive-thumb1.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb1.png`} width={300} height={400} alt="img" />
                 </div>
                 <div className="thumb2">
-                  <img src="assets/img/thumbnail/drive-thumb2.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb2.png`} width={300} height={400} alt="img" />
                 </div>
               </div>
             </div>
@@ -124,10 +125,10 @@ export default function ServiceAreaThree({ style_2 }: ServiceAreaThreeProps) {
               </div>
               <div className="drive-thumb-wrap gap-2 d-flex align-items-center justify-content-between w-100">
                 <div className="thumb1">
-                  <img src="assets/img/thumbnail/drive-thumb1.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb1.png`} width={300} height={400} alt="img" />
                 </div>
                 <div className="thumb2">
-                  <img src="assets/img/thumbnail/drive-thumb2.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb2.png`} width={300} height={400} alt="img" />
                 </div>
               </div>
             </div>
@@ -153,10 +154,10 @@ export default function ServiceAreaThree({ style_2 }: ServiceAreaThreeProps) {
               </div>
               <div className="drive-thumb-wrap gap-2 d-flex align-items-center justify-content-between w-100">
                 <div className="thumb1">
-                  <img src="assets/img/thumbnail/drive-thumb1.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb1.png`} width={300} height={400} alt="img" />
                 </div>
                 <div className="thumb2">
-                  <img src="assets/img/thumbnail/drive-thumb2.png" alt="img" />
+                  <Image src={`/assets/img/thumbnail/drive-thumb2.png`} width={300} height={400} alt="img" />
                 </div>
               </div>
             </div>
@@ -170,7 +171,7 @@ export default function ServiceAreaThree({ style_2 }: ServiceAreaThreeProps) {
             <div className="showreel-content">
               ©{new Date().getFullYear()}
               <div className="starburst-mask cir36">
-                <img src="assets/img/thumbnail/mask-thumb.png" alt="img" />
+                <Image src={`/assets/img/thumbnail/mask-thumb.png`} width={140} height={140} alt="img" />
               </div>
               SHOWREEL
             </div>

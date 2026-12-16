@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -6,7 +7,7 @@ export default function AwardsAreaThree() {
     <>
       {/* <!-- recent word Section Start --> */}
       <section className="recent-word-section fix">
-        <img src="assets/img/blog/blog-circle.png" alt="img" className="circle-ele cir36" />
+        <Image src={`/assets/img/blog/blog-circle.png`} width={198} height={198} alt="img" className="circle-ele cir36" />
         <div className="container border-end border-start p-md-0">
           <div className="section-padding">
             <div
@@ -41,7 +42,7 @@ export default function AwardsAreaThree() {
               <div className="recent-single-items">
                 <div className="recent-head wow fadeInUp" data-wow-delay="0.5s">
                   <Link href="/project-details" className="thumb rounded-4">
-                    <img src="assets/img/project/word-thumb1.png" alt="img" className="w-100 img rounded-4" />
+                    <Image src={`/assets/img/project/word-thumb1.png`} width={623} height={340} alt="img" className="w-100 img rounded-4" />
                   </Link>
                   <div className="serial text-nowrap">
                     01 <small>/05</small>
@@ -68,14 +69,14 @@ export default function AwardsAreaThree() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW PROJECT
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>
                   </div>
                   <Link href="/service-details" className="thumb-small rounded-4 wow fadeInUp"
                     data-wow-delay="0.7s">
-                    <img src="assets/img/project/word-thumb2.png" alt="img" className="w-100 img rounded-4" />
+                    <Image src={`/assets/img/project/word-thumb2.png`} width={240} height={268} alt="img" className="w-100 img rounded-4" />
                   </Link>
                 </div>
               </div>
@@ -85,13 +86,13 @@ export default function AwardsAreaThree() {
                     01 <small>/05</small>
                   </div>
                   <Link href="/project-details" className="thumb rounded-4">
-                    <img src="assets/img/project/word-thumb3.png" alt="img" className="w-100 img rounded-4" />
+                    <Image src={`/assets/img/project/word-thumb3.png`} width={599} height={340} alt="img" className="w-100 img rounded-4" />
                   </Link>
                 </div>
                 <div className="recent-word-content me-lg-auto pt-3">
                   <Link href="/service-details" className="thumb-small rounded-4 wow fadeInUp"
                     data-wow-delay="0.7s">
-                    <img src="assets/img/project/word-thumb4.png" alt="img" className="w-100 img rounded-4" />
+                    <Image src={`/assets/img/project/word-thumb4.png`} width={240} height={268} alt="img" className="w-100 img rounded-4" />
                   </Link>
                   <div className="cont wow fadeInUp" data-wow-delay="0.6s">
                     <Link href="/project-details"
@@ -113,7 +114,7 @@ export default function AwardsAreaThree() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW PROJECT
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>
@@ -123,7 +124,7 @@ export default function AwardsAreaThree() {
               <div className="recent-single-items">
                 <div className="recent-head wow fadeInUp" data-wow-delay="0.5s">
                   <Link href="/project-details" className="thumb rounded-4">
-                    <img src="assets/img/project/word-thumb5.png" alt="img" className="w-100 img rounded-4" />
+                    <Image src={`/assets/img/project/word-thumb5.png`} width={623} height={340} alt="img" className="w-100 img rounded-4" />
                   </Link>
                   <div className="serial text-nowrap">
                     02 <small>/05</small>
@@ -150,14 +151,14 @@ export default function AwardsAreaThree() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW PROJECT
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>
                   </div>
                   <Link href="/service-details" className="thumb-small rounded-4 wow fadeInUp"
                     data-wow-delay="0.7s">
-                    <img src="assets/img/project/word-thumb6.png" alt="img" className="w-100 img rounded-4" />
+                    <Image src={`/assets/img/project/word-thumb6.png`} width={240} height={268} alt="img" className="w-100 img rounded-4" />
                   </Link>
                 </div>
               </div>

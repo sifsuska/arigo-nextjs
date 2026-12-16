@@ -1,3 +1,4 @@
+import Image from "next/image";
 import MobileMenu from "@/layouts/headers/MobileMenu";
 import Link from "next/link";
 
@@ -16,7 +17,7 @@ export default function Offcanvas({ offCanvasOpen, setOffCanvasOpen }: Offcanvas
             <div className="offcanvas__content">
               <div className="offcanvas__top mb-4 d-flex justify-content-between align-items-center">
                 <Link href="/" className="offcanvas__logo">
-                  <img src="assets/img/logo/logo-black.png" alt="logo-img" />
+                  <Image src={`/assets/img/logo/logo-black.png`} width={250} height={75} alt="logo-img" />
                 </Link>
                 <div className="offcanvas__close">
                   <button onClick={() => setOffCanvasOpen(false)}>

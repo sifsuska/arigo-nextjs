@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link"
 import VideoPopup from "../modals/VideoPopup"
 import { Swiper, SwiperSlide } from "swiper/react"
@@ -27,23 +28,23 @@ export default function ServiceDetailsArea() {
 
                 <SwiperSlide className="swiper-slide rounded-5 overflow-hidden">
                   <Link href="/service-details" className="thumb rounded-5 overflow-hidden w-100 d-block">
-                    <img src="assets/img/service/service-slide1.png" alt="img" className="w-100" />
+                    <Image src={`/assets/img/service/service-slide1.png`} width={1600} height={700} sizes="100vw" alt="img" className="w-100" />
                   </Link>
                 </SwiperSlide>
                 <SwiperSlide className="swiper-slide rounded-5 overflow-hidden">
                   <Link href="/service-details" className="thumb rounded-5 overflow-hidden w-100 d-block">
-                    <img src="assets/img/service/service-slide2.png" alt="img" className="w-100" />
+                    <Image src={`/assets/img/service/service-slide2.png`} width={1600} height={700} sizes="100vw" alt="img" className="w-100" />
                   </Link>
                 </SwiperSlide>
 
                 <SwiperSlide className="swiper-slide rounded-5 overflow-hidden">
                   <Link href="/service-details" className="thumb rounded-5 overflow-hidden w-100 d-block">
-                    <img src="assets/img/service/service-slide1.png" alt="img" className="w-100" />
+                    <Image src={`/assets/img/service/service-slide1.png`} width={1600} height={700} sizes="100vw" alt="img" className="w-100" />
                   </Link>
                 </SwiperSlide>
                 <SwiperSlide className="swiper-slide rounded-5 overflow-hidden">
                   <Link href="/service-details" className="thumb rounded-5 overflow-hidden w-100 d-block">
-                    <img src="assets/img/service/service-slide2.png" alt="img" className="w-100" />
+                    <Image src={`/assets/img/service/service-slide2.png`} width={1600} height={700} sizes="100vw" alt="img" className="w-100" />
                   </Link>
                 </SwiperSlide>
 
@@ -107,16 +108,16 @@ export default function ServiceDetailsArea() {
               <div className="col-lg-4">
                 <div className="d-flex gap-3 align-items-center">
                   <div className="thumb w-100 rounded-4 wow fadeInUp" data-wow-delay="0.4s">
-                    <img src="assets/img/service/service-box1.png" alt="img" className="w-100 rounded-4" />
+                    <Image src={`/assets/img/service/service-box1.png`} width={253} height={258} alt="img" className="w-100 rounded-4" />
                   </div>
                   <div className="w-100">
                     <div className="d-flex flex-column gap-3">
                       <div className="thumb w-100 rounded-4 wow fadeInUp" data-wow-delay="0.5s">
-                        <img src="assets/img/service/service-box2.png" alt="img"
+                        <Image src={`/assets/img/service/service-box2.png`} width={251} height={202} alt="img"
                           className="w-100 rounded-4" />
                       </div>
                       <div className="thumb w-100 rounded-4 wow fadeInUp" data-wow-delay="0.6s">
-                        <img src="assets/img/service/service-box3.png" alt="img"
+                        <Image src={`/assets/img/service/service-box3.png`} width={251} height={274} alt="img"
                           className="w-100 rounded-4" />
                       </div>
                     </div>
@@ -127,7 +128,7 @@ export default function ServiceDetailsArea() {
                 <VideoPopup>
                   <div className="thumb d-center w-100 rounded-4 position-relative wow fadeInUp"
                     data-wow-delay="0.7s">
-                    <img src="assets/img/service/service-box4.png" alt="img" className="w-100 rounded-4" />
+                    <Image src={`/assets/img/service/service-box4.png`} width={522} height={556} alt="img" className="w-100 rounded-4" />
                     <a style={{ cursor: "pointer" }}
                       className="video_148 zoom-in text-uppercase position-absolute video-popup rounded-circle d-center fs-24px text-white bg-theme">
                       Play
@@ -139,10 +140,10 @@ export default function ServiceDetailsArea() {
               <div className="col-lg-4">
                 <div className="d-flex gap-3 align-items-start">
                   <div className="thumb mt-lg-5 pt-xxl-3 w-100 rounded-4 wow fadeInUp" data-wow-delay="0.5s">
-                    <img src="assets/img/service/service-box5.png" alt="img" className="w-100 rounded-4" />
+                    <Image src={`/assets/img/service/service-box5.png`} width={254} height={412} alt="img" className="w-100 rounded-4" />
                   </div>
                   <div className="thumb w-100 rounded-4 wow fadeInUp" data-wow-delay="0.7s">
-                    <img src="assets/img/service/service-box6.png" alt="img" className="w-100 rounded-4" />
+                    <Image src={`/assets/img/service/service-box6.png`} width={253} height={249} alt="img" className="w-100 rounded-4" />
                   </div>
                 </div>
               </div>

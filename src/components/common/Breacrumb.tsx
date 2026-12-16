@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 interface BreacrumbProps {
@@ -23,7 +24,7 @@ export default function Breacrumb({ title, subtitle }: BreacrumbProps) {
                   </Link>
                 </li>
                 <li>
-                  //
+                  {"//"}
                 </li>
                 <li>
                   {subtitle}
@@ -32,7 +33,7 @@ export default function Breacrumb({ title, subtitle }: BreacrumbProps) {
             </div>
           </div>
         </div>
-        <img src="assets/img/element/circle-opacity.png" alt="img" className="breadcrumb-cirlce cir36" />
+        <Image src={`/assets/img/element/circle-opacity.png`} width={184} height={184} alt="img" className="breadcrumb-cirlce cir36" />
       </section>
       {/* <!-- Banner Section Start --> */}
     </>

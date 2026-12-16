@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 
@@ -6,7 +7,7 @@ export default function BlogAreaThree() {
     <>
       {/* <!-- News Section Start --> */}
       <section className="news-section news-section03 section-padding fix">
-        <img src="assets/img/blog/blog-circle.png" alt="img" className="circle-ele cir36" />
+        <Image src={`/assets/img/blog/blog-circle.png`} width={198} height={198} alt="img" className="circle-ele cir36" />
         <div className="container">
           <div className="d-flex flex-md-nowrap gap-2 flex-wrap align-items-end justify-content-center gap-4 mb-48">
             <div className="section-header-unique d-flex justify-content-start gap-2">
@@ -41,9 +42,9 @@ export default function BlogAreaThree() {
                   <div className="news-thumb-area d-flex gap-xl-4 gap-3 overflow-hidden">
                     <Link href="/blog-details"
                       className="news-image w-100 image-box-effect d-flex position-relative overflow-hidden rounded-4">
-                      <img src="assets/img/blog/blog3-v1.png" alt="img" className="w-100 img rounded-4" />
-                      <img src="assets/img/blog/blog3-v1.png" alt="img" className="w-100 img rounded-4" />
-                      <img src="assets/img/blog/blog3-v1.png" alt="img" className="w-100 rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v1.png`} width={400} height={250} alt="img" className="w-100 img rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v1.png`} width={400} height={250} alt="img" className="w-100 img rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v1.png`} width={400} height={250} alt="img" className="w-100 rounded-4" />
                     </Link>
                     <div className="rotated-text">
                       <span
@@ -66,7 +67,7 @@ export default function BlogAreaThree() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW Blog
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>
@@ -78,9 +79,9 @@ export default function BlogAreaThree() {
                   <div className="news-thumb-area d-flex gap-xl-4 gap-3 overflow-hidden">
                     <Link href="/blog-details"
                       className="news-image w-100 image-box-effect d-flex position-relative overflow-hidden rounded-4">
-                      <img src="assets/img/blog/blog3-v2.png" alt="img" className="w-100 img rounded-4" />
-                      <img src="assets/img/blog/blog3-v2.png" alt="img" className="w-100 img rounded-4" />
-                      <img src="assets/img/blog/blog3-v2.png" alt="img" className="w-100 rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v2.png`} width={420} height={250} alt="img" className="w-100 img rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v2.png`} width={420} height={250} alt="img" className="w-100 img rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v2.png`} width={420} height={250} alt="img" className="w-100 rounded-4" />
                     </Link>
                     <div className="rotated-text">
                       <span
@@ -104,7 +105,7 @@ export default function BlogAreaThree() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW Blog
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>
@@ -116,9 +117,9 @@ export default function BlogAreaThree() {
                   <div className="news-thumb-area d-flex gap-xl-4 gap-3 overflow-hidden">
                     <Link href="/blog-details"
                       className="news-image w-100 image-box-effect d-flex position-relative overflow-hidden rounded-4">
-                      <img src="assets/img/blog/blog3-v3.png" alt="img" className="w-100 img rounded-4" />
-                      <img src="assets/img/blog/blog3-v3.png" alt="img" className="w-100 img rounded-4" />
-                      <img src="assets/img/blog/blog3-v3.png" alt="img" className="w-100 rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v3.png`} width={400} height={250} alt="img" className="w-100 img rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v3.png`} width={400} height={250} alt="img" className="w-100 img rounded-4" />
+                      <Image src={`/assets/img/blog/blog3-v3.png`} width={400} height={250} alt="img" className="w-100 rounded-4" />
                     </Link>
                     <div className="rotated-text">
                       <span
@@ -142,7 +143,7 @@ export default function BlogAreaThree() {
                         className="read-more text-dark fw-semibold text-uppercase heading-font text-decoration-underline d-flex align-items-center gap-2">
                         VIEW Blog
                         <div className="bg-theme w-32 min-w-32 h-32 p1-bg rounded-circle d-center">
-                          <img src="assets/img/icon/right-arrow.svg" alt="img" />
+                          <Image src={`/assets/img/icon/right-arrow.svg`} width={18} height={18} alt="img" />
                         </div>
                       </Link>
                     </div>

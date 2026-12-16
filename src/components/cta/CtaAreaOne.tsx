@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function CtaAreaOne() {
@@ -9,13 +10,13 @@ export default function CtaAreaOne() {
           <div className="together-wrapper">
             <div className="together-thumb-wrap mb-48">
               <div className="thumb1 wow fadeInLeft" data-wow-delay="0.5s">
-                <img src="assets/img/thumbnail/together3.png" alt="img" />
+                <Image src={`/assets/img/thumbnail/together3.png`} width={200} height={264} alt="img" />
               </div>
               <div className="thumb2 wow fadeInUp" data-wow-delay="0.7s">
-                <img src="assets/img/thumbnail/together2.png" alt="img" />
+                <Image src={`/assets/img/thumbnail/together2.png`} width={512} height={384} alt="img" />
               </div>
               <div className="thumb3 wow fadeInRight" data-wow-delay="0.6s">
-                <img src="assets/img/thumbnail/together1.png" alt="img" />
+                <Image src={`/assets/img/thumbnail/together1.png`} width={260} height={164} alt="img" />
               </div>
             </div>
             <div className="contents">
